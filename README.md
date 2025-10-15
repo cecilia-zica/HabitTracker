@@ -1,4 +1,4 @@
-# 🟩 Day 37 — Habit Tracker
+# Day 37 — Habit Tracker
 
 A simple Python app to track daily habits and visualize progress over time.  
 Part of my **#100DaysOfCode** challenge 💻
